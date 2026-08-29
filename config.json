@@ -1,0 +1,13 @@
+{
+  "provider": "openai",
+  "openai": {
+    "model": "gpt-4o-mini",
+    "temperature": 0.7,
+    "max_token": 500
+  },
+  "gemini": {
+    "model": "models/gemini-3.6-flash",
+    "temperature": 0.7,
+    "max_token": 600
+  }
+}
